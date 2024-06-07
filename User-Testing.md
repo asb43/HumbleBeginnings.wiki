@@ -1,7 +1,7 @@
 # USER TESTING IS OPTIONAL FOR THIS PROJECT
 All info on tested individuals will not be stored on this page or anywhere else
 
-If you want to test out the project and give feedback feel free to send me message here or on [LinkedIn]https://www.linkedin.com/in/zkc43/) 
+If you want to test out the project and give feedback feel free to send me message here or on LinkedIn (https://www.linkedin.com/in/zkc43/)
 
 
 some things that a tester has said:
